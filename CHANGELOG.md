@@ -1,5 +1,23 @@
 # bimED changelog
 
+## 0.1.1
+
+Update for Revit 2025, 2026, and 2027.
+
+### Export to Excel
+
+- Added a **Categories** tab. Select model or annotation categories, then the parameters to export, without creating a schedule. Each category becomes a worksheet with one row per element. **Column Order** shows each worksheet's columns with two sample elements; move or remove columns there.
+- Added the **Include linked models** option. Elements in loaded linked models export as read-only rows, with a **Model** column naming their model. For schedules, this applies to schedules with **Include elements in links** turned on, with **Entire model** as the scope.
+- Added **Current selection** to the export scope, and a **Reset** button that clears the selected schedules, categories and parameters.
+- **Workset** is now editable in workshared models, chosen from a list of the model's worksets. Other fixed-choice parameters, such as **Location Line**, are chosen from a list of their values.
+- Changed the cell colours: editable cells are blue, editable type parameters yellow, and read-only cells peach. Cells for missing parameters are peach with dots. The Export window's lists use the same colours.
+- Option explanations moved from the window into tooltips.
+
+### Import from Excel
+
+- Edits to rows from linked models are listed with the status **Linked model** and are not imported.
+- Workbooks from the Categories tab import the same way as schedule workbooks.
+
 ## 0.1.0
 
 Initial bimED release for Revit 2025, 2026, and 2027.
